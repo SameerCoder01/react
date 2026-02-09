@@ -1,0 +1,26 @@
+.app {
+  text-align: center;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  background: #222;
+  padding: 20px 0;
+}
+
+.header nav {
+  margin-top: 10px;
+}
+
+.header a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* CONTENT */
+.card {
+  margin: 15px 0;
+}
