@@ -1,19 +1,9 @@
-import React from "react";
-
-const Header = () => {
+export default function Header({cartCount}){
   return (
-    <header className="header">
-      <h1>
-        <center>
-        My App
-        </center>
-        </h1>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/contact">Contact</a>
-      </nav>
-    </header>
-  );
-};
+    <div>
+      <h1>React Demo App</h1>
+      <p>Cart Item :{cartCount}</p>
 
-export default Header;
+    </div>
+  )
+}
